@@ -38,3 +38,6 @@ Audited live on **2026-11-25**.
 | `PRGuard` | Public | `main` | `v0.1.0` | 4/4 pytest | Released |
 | `RegexLab` | Public | `main` | `v0.1.0` | 5/5 pytest | Released |
 | `MarkdownForge` | Public | `main` | `v0.1.0` | 4/4 pytest | Released |
+| `CommitStory` | Public | `main` | `v0.1.0` | 4/4 pytest | Released |
+| `MigrationGuard` | Public | `main` | `v0.1.0` | 4/4 pytest | Released |
+| `WebVitalsCI` | Public | `main` | `v0.1.0` | 3/3 pytest | Released |
