@@ -41,3 +41,4 @@ Audited live on **2026-11-25**.
 | `CommitStory` | Public | `main` | `v0.1.0` | 4/4 pytest | Released |
 | `MigrationGuard` | Public | `main` | `v0.1.0` | 4/4 pytest | Released |
 | `WebVitalsCI` | Public | `main` | `v0.1.0` | 3/3 pytest | Released |
+| `SiteSentinel` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |
