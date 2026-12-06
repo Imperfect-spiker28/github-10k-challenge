@@ -46,3 +46,4 @@ Audited live on **2026-11-25**.
 | `RecallOS` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |
 | `LogLens` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |
 | `DepAudit` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |
+| `CronGuard` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |
