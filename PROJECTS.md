@@ -53,3 +53,5 @@ Audited live on **2026-11-25**.
 | `DockerLint` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |
 | `LockCheck` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |
 | `SchemaDiff` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |
+| `LicenseLint` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |
+| `RateBench` | Public | `main` | `v0.1.0` | 1/1 pytest | Released |
