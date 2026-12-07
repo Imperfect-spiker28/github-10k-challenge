@@ -55,3 +55,5 @@ Audited live on **2026-11-25**.
 | `SchemaDiff` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |
 | `LicenseLint` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |
 | `RateBench` | Public | `main` | `v0.1.0` | 1/1 pytest | Released |
+| `DeadLink` | Public | `main` | `v0.1.0` | 1/1 pytest | Released |
+| `YamlLintCI` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |

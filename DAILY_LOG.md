@@ -1,6 +1,30 @@
 # Daily Engineering & Contribution Log
 
 ---
+DATE: 2026-12-07 (Scheduled 4h Sprint #2: DeadLink & YamlLintCI + Portfolio Sync)
+PROJECTS WORKED ON: DeadLink, YamlLintCI, portfolio, github-10k-challenge
+FEATURES COMPLETED:
+- DeadLink (v0.1.0): HTML/Markdown internal file & concurrent external HTTP/HTTPS link integrity checker (HEAD with GET fallback, fenced-code-block ignore, `--json`, `--fail-on-broken`)
+- YamlLintCI (v0.1.0): YAML & GitHub Actions workflow security linter (`YL001`–`YL005`: tab indentation, trailing whitespace, mutable `@main`/`@master` actions, missing `permissions:`, untrusted `github.event.*` in `run:`)
+- Synced DeadLink & YamlLintCI to `usePortfolioStore.ts` and Supabase `projects` (`khdaehsojchkpfhojgxw`), pushed `portfolio` (`c663558`)
+BUGS FIXED: N/A
+TESTS PASSED:
+- DeadLink: 1/1 pytest passed (0.72s) against live `ThreadingHTTPServer`
+- YamlLintCI: 2/2 pytest passed (0.12s)
+- Portfolio 3-step verification: `pnpm run build` + `pnpm run validate:seo` (146 PASSED, 0 FAILED) + `git push origin main`
+SECURITY FINDINGS: Zero exposed secrets; CI workflows stored in `docs/ci.yml` pending `gh auth refresh -s workflow`
+COMMITS:
+- DeadLink: 258dfaf, b4c4083, a5debba
+- YamlLintCI: cfb6d93, 19b735b, 23e85d2
+PULL REQUESTS: 0
+ISSUES: 0
+RELEASES: DeadLink v0.1.0, YamlLintCI v0.1.0
+CONTRIBUTION COUNT VERIFIED: Pending post-push GraphQL check
+BLOCKERS:
+- Run `gh auth refresh -s workflow` in terminal to enable pushing `.github/workflows/*.yml` directly
+NEXT DAY PLAN: Continue 4-hourly sprints + Workstream C improvements on non-protected repos
+
+---
 DATE: 2026-12-07 (Manual Timer Run: LicenseLint & RateBench + Social Drafts)
 PROJECTS WORKED ON: LicenseLint, RateBench, portfolio, github-10k-challenge
 FEATURES COMPLETED:
