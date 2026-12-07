@@ -57,3 +57,5 @@ Audited live on **2026-11-25**.
 | `RateBench` | Public | `main` | `v0.1.0` | 1/1 pytest | Released |
 | `DeadLink` | Public | `main` | `v0.1.0` | 1/1 pytest | Released |
 | `YamlLintCI` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |
+| `A11yAudit` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |
+| `SizeBudget` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |

@@ -1,6 +1,12 @@
 # Daily Engineering & Contribution Log
 
 ---
+DATE: 2026-12-08 (Scheduled 4h Sprint #3: A11yAudit & SizeBudget + Portfolio Sync)
+WORKED ON:
+- Built & shipped `A11yAudit` (`v0.1.0` — `https://github.com/Imperfect-spiker28/A11yAudit`): static HTML WCAG 2.1 linter (`AA001`-`AA006`: `lang`, `alt`, `label`/`aria-label`, heading hierarchy, positive `tabindex`, empty `<button>`/`<a>`) in `src/a11yaudit/auditor.py` & `cli.py`, `2/2` pytest passed (`0.08s`), commits `c692aee`, `5ec6b34`, `ead5593`, tagged & released `v0.1.0`.
+- Built & shipped `SizeBudget` (`v0.1.0` — `https://github.com/Imperfect-spiker28/SizeBudget`): directory & artifact size-budget guard (`SB001` per-file ceiling, `SB002` total MB ceiling, `SB003` junk files `.DS_Store`, `Thumbs.db`, `.log`/`.tmp`) in `src/sizebudget/checker.py` & `cli.py`, `2/2` pytest passed (`0.04s`), commits `c79606f`, `273b320`, `ee44f82`, tagged & released `v0.1.0`.
+- Synced `a11yaudit` (sort_order `37`) and `sizebudget` (sort_order `38`) to Supabase `projects` (`khdaehsojchkpfhojgxw`) and `port2-draft/src/store/usePortfolioStore.ts` (+66 lines), verified `pnpm run build` (`737ms`) & `pnpm run validate:seo` (`146 PASSED, 0 FAILED`), committed & pushed `7d8d2b9`.
+---
 DATE: 2026-12-07 (Scheduled 4h Sprint #2: DeadLink & YamlLintCI + Portfolio Sync)
 PROJECTS WORKED ON: DeadLink, YamlLintCI, portfolio, github-10k-challenge
 FEATURES COMPLETED:
