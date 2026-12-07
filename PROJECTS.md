@@ -48,3 +48,6 @@ Audited live on **2026-11-25**.
 | `DepAudit` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |
 | `CronGuard` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |
 | `HeaderShield` | Public | `main` | `v0.1.0` | 4/4 pytest | Released |
+| `PortMap` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |
+| `SecretSweep` | Public | `main` | `v0.1.0` | 1/1 pytest | Released |
+| `DockerLint` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |
