@@ -59,3 +59,5 @@ Audited live on **2026-11-25**.
 | `YamlLintCI` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |
 | `A11yAudit` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |
 | `SizeBudget` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |
+| `CodeOwnersCheck` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |
+| `ChangelogLint` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |

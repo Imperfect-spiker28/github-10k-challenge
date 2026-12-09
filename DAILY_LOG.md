@@ -1,6 +1,12 @@
 # Daily Engineering & Contribution Log
 
 ---
+DATE: 2026-12-09 (Scheduled 4h Sprint #4: CodeOwnersCheck & ChangelogLint + Portfolio Sync)
+WORKED ON:
+- Built & shipped `CodeOwnersCheck` (`v0.1.0` — `https://github.com/Imperfect-spiker28/CodeOwnersCheck`): zero-dependency `CODEOWNERS` syntax validator (`CO001`, `CO002`), unowned-path coverage auditor (`CO003`), and last-match-wins lookup (`codeownerscheck match`) in `src/codeownerscheck/auditor.py` & `cli.py`, `2/2` pytest passed (`0.06s`), commits `c0e6660`, `4e77c81`, `d259a96`, tagged & released `v0.1.0`.
+- Built & shipped `ChangelogLint` (`v0.1.0` — `https://github.com/Imperfect-spiker28/ChangelogLint`): zero-dependency Keep-a-Changelog validator (`CL001`–`CL003`: `# Changelog`, `## [Unreleased]`, non-empty releases, descending SemVer headings, categories & comparison links) in `src/changeloglint/linter.py` & `cli.py`, `2/2` pytest passed (`0.04s`), commits `47cb23d`, `9a219d2`, `89d55d2`, tagged & released `v0.1.0`.
+- Synced `codeownerscheck` (`sort_order: 39`) and `changeloglint` (`sort_order: 40`) to Supabase `projects` (`khdaehsojchkpfhojgxw`) and `port2-draft/src/store/usePortfolioStore.ts` (+66 lines), verified `pnpm run build` (`5.27s`) & `pnpm run validate:seo` (`146 PASSED, 0 FAILED`).
+---
 DATE: 2026-12-08 (Scheduled 4h Sprint #3: A11yAudit & SizeBudget + Portfolio Sync)
 WORKED ON:
 - Built & shipped `A11yAudit` (`v0.1.0` — `https://github.com/Imperfect-spiker28/A11yAudit`): static HTML WCAG 2.1 linter (`AA001`-`AA006`: `lang`, `alt`, `label`/`aria-label`, heading hierarchy, positive `tabindex`, empty `<button>`/`<a>`) in `src/a11yaudit/auditor.py` & `cli.py`, `2/2` pytest passed (`0.08s`), commits `c692aee`, `5ec6b34`, `ead5593`, tagged & released `v0.1.0`.
