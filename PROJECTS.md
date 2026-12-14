@@ -61,3 +61,5 @@ Audited live on **2026-11-25**.
 | `SizeBudget` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |
 | `CodeOwnersCheck` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |
 | `ChangelogLint` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |
+| `OpenAPILint` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |
+| `DotfileAudit` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |
