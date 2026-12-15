@@ -63,3 +63,5 @@ Audited live on **2026-11-25**.
 | `ChangelogLint` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |
 | `OpenAPILint` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |
 | `DotfileAudit` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |
+| `TomlCheck` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |
+| `CsvGuard` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |
