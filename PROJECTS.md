@@ -67,3 +67,5 @@ Audited live on **2026-11-25**.
 | `CsvGuard` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |
 | `PathGuard` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |
 | `XmlLintCI` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |
+| `IniGuard` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |
+| `SqlFmtCheck` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |

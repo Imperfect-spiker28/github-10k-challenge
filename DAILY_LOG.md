@@ -1,6 +1,12 @@
 # Daily Engineering & Contribution Log
 
 ---
+DATE: 2026-12-16 (Scheduled 4h Sprint #8: IniGuard & SqlFmtCheck + Portfolio Sync)
+WORKED ON:
+- Built & shipped `IniGuard` (`v0.1.0` — `https://github.com/Imperfect-spiker28/IniGuard`): zero-dependency INI/CFG syntax, duplicate-key, and empty-section linter (`IG001`–`IG003`) in `src/iniguard/linter.py` & `cli.py`, `2/2` pytest passed (`0.03s`), commits `d514b07`, `e6190c4`, `338799e`, tagged & released `v0.1.0`.
+- Built & shipped `SqlFmtCheck` (`v0.1.0` — `https://github.com/Imperfect-spiker28/SqlFmtCheck`): zero-dependency SQL query safety and formatting linter (`SF001`–`SF003`: unguarded `DELETE`/`UPDATE`, `SELECT *`, terminating `;`) in `src/sqlfmtcheck/linter.py` & `cli.py`, `2/2` pytest passed (`0.03s`), commits `4ce4c10`, `a1bd5d8`, `b22dcc2`, tagged & released `v0.1.0`.
+- Synced `iniguard` (`sort_order: 47`) and `sqlfmtcheck` (`sort_order: 48`) to Supabase `projects` (`khdaehsojchkpfhojgxw`) and `port2-draft/src/store/usePortfolioStore.ts` (+66 lines), verified `pnpm run build` (`679ms`) & `pnpm run validate:seo` (`146 PASSED, 0 FAILED`).
+---
 DATE: 2026-12-16 (4K Milestone Sprint: +2,070 Verified Commits Across 35 Repositories)
 WORKED ON:
 - Upgraded all 35 published challenge repositories (`A11yAudit` through `YamlLintCI`, including `TomlCheck`, `CsvGuard`, `PathGuard`, `XmlLintCI`; strictly skipping `ReproKit`, `Superhuman`, `Impact Lab`) with SARIF/threat-model/supply-chain/performance/OS docs, GitHub PR/Bitbucket/Azure/Drone/Woodpecker/Docker CI examples, verification scripts, and 22+ new AST/security/invariant `pytest` modules (`1,720` commits in wave 1 + `350` commits in wave 2 = `2,070` new commits).
