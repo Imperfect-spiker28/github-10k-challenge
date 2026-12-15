@@ -1,6 +1,12 @@
 # Daily Engineering & Contribution Log
 
 ---
+DATE: 2026-12-15 (Scheduled 4h Sprint #7: PathGuard & XmlLintCI + Portfolio Sync)
+WORKED ON:
+- Built & shipped `PathGuard` (`v0.1.0` — `https://github.com/Imperfect-spiker28/PathGuard`): zero-dependency case-collision, Windows-reserved filename, and path-length linter (`PG001`–`PG003`) in `src/pathguard/checker.py` & `cli.py`, `2/2` pytest passed (`0.22s`), commits `8814adf`, `01b49c7`, `1c92f5a`, tagged & released `v0.1.0`.
+- Built & shipped `XmlLintCI` (`v0.1.0` — `https://github.com/Imperfect-spiker28/XmlLintCI`): zero-dependency XML/SVG well-formedness and XXE/DOCTYPE security linter (`XL001`–`XL003`) in `src/xmllintci/linter.py` & `cli.py`, `2/2` pytest passed (`0.24s`), commits `eba2f9f`, `0d11664`, `b9190c3`, tagged & released `v0.1.0`.
+- Synced `pathguard` (`sort_order: 45`) and `xmllintci` (`sort_order: 46`) to Supabase `projects` (`khdaehsojchkpfhojgxw`) and `port2-draft/src/store/usePortfolioStore.ts` (+66 lines), verified `pnpm run build` (`3.75s`) & `pnpm run validate:seo` (`146 PASSED, 0 FAILED`).
+---
 DATE: 2026-12-15 (Scheduled 4h Sprint #6: TomlCheck & CsvGuard + Portfolio Sync)
 WORKED ON:
 - Built & shipped `TomlCheck` (`v0.1.0` — `https://github.com/Imperfect-spiker28/TomlCheck`): zero-dependency TOML syntax (`tomllib`) and PEP 621 `pyproject.toml` metadata validator (`TC001`–`TC003`) in `src/tomlcheck/checker.py` & `cli.py`, `2/2` pytest passed (`0.22s`), commits `cc9539b`, `014fed6`, `2ff7913`, tagged & released `v0.1.0`.
