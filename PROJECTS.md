@@ -69,3 +69,5 @@ Audited live on **2026-11-25**.
 | `XmlLintCI` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |
 | `IniGuard` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |
 | `SqlFmtCheck` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |
+| `LicenseHeader` | Public | `main` | `v0.1.0` | 1/1 pytest | Released |
+| `DocstringLint` | Public | `main` | `v0.1.0` | 2/2 pytest | Released |
