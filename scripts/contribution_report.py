@@ -42,7 +42,7 @@ def main() -> int:
     print(f"  - PRs:      {cc.get('totalPullRequestContributions', 0)}")
     print(f"  - Reviews:  {cc.get('totalPullRequestReviewContributions', 0)}")
     print(f"  - Issues:   {cc.get('totalIssueContributions', 0)}")
-    print(f"Remaining to 50,000 target: {max(0, 50000 - cal_total)}")
+    print(f"Remaining to 100,000 target: {max(0, 100000 - cal_total)}")
     return 0
 
 
